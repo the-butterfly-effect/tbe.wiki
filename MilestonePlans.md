@@ -2,7 +2,7 @@
 
 TBE needs a roadmap: what do we want to do when?
 
-First up: getting a "milestone A" released.
+First up: getting ["Milestone A"](https://github.com/kaa-ching/tbe/milestones/Milestone%20A) released.
 
 Planned features:
 * new UI compared to milestone-9 (actually, the UI was fully overhauled twice)
@@ -12,7 +12,7 @@ Planned features:
 * disabled level editor - it is too broken to release
 
 
-Milestone B:
+[Milestone B](https://github.com/kaa-ching/tbe/milestones/Milestone%20B):
 * make the level editor work again
 * new objects?
 * new levels?
