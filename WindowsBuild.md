@@ -26,7 +26,7 @@ To download the source code, do the following:
  * Click the _Clone_ button
  * It will take a while, but the application will complete the cloning and the real Git GUI appears. If you take the Windows Explorer, you'll also see that the `C:\TBE` directory is now filled with files.
 
-*TODO:* set tree to a specific tag or branch
+**TODO:** set tree to a specific tag or branch
 
 ## configuring
 To configure and build the source code, do the following:
@@ -57,7 +57,7 @@ To configure and build the source code, do the following:
  * Click _Run CMake_, it should generate some output and everything should be just fine.
  * Click _Finish_
 
-*TODO:* configure *Debug* vs *Release*
+**TODO:** configure *Debug* vs *Release*
 
 ## Compiling the source code
 
