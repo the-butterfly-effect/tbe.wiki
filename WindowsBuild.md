@@ -12,7 +12,7 @@ Install the following packages:
  * from [qt.io](qt.io): download and install `qt-opensource-windows-x86-mingw482-4.8.6-1.exe`
  * also from [qt.io](qt.io): download and install `qt-creator-opensource-windows-x86-3.5.0.exe`
  * from [git-scm.com](git-scm.com): download and install git-2.5.3-64-bit.exe
- * from [cmake.org](cmake.org): download and install `[https://cmake.org/files/v3.3/cmake-3.3.2-win32-x86.exe](cmake-3.3.2-win32-x86.exe)`
+ * from [cmake.org](cmake.org): download and install `cmake-3.3.2-win32-x86.exe`
 
 ## getting the source code
 To download the source code, do the following:
