@@ -26,6 +26,8 @@ To download the source code, do the following:
  * Click the _Clone_ button
  * It will take a while, but the application will complete the cloning and the real Git GUI appears. If you take the Windows Explorer, you'll also see that the `C:\TBE` directory is now filled with files.
 
+*TODO:* set tree to a specific tag or branch
+
 ## configuring
 To configure and build the source code, do the following:
  * Start QT Creator.
@@ -55,6 +57,16 @@ To configure and build the source code, do the following:
  * Click _Run CMake_, it should generate some output and everything should be just fine.
  * Click _Finish_
 
-## building
+*TODO:* configure *Debug* vs *Release*
+
+## Compiling the source code
+
+### compile Debug version and run internally
+To just compile the source code, run the build tool (the hammer in the bottom-left of Qt Creator).
+Qt Creator will start compiling, but this will take a while. You might want to click on the _Compile Output_ button at the bottom to show the dialog with the compiler output. Everything should compile as expected.
+
+### compile Release version for packaging
+TODO
 
 ## packaging
+TODO
