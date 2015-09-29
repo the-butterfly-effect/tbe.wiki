@@ -15,7 +15,7 @@ Install the following packages:
  * from [qt.io](qt.io): download and install `qt-opensource-windows-x86-mingw482-4.8.6-1.exe`
  * also from [qt.io](qt.io): download and install `qt-creator-opensource-windows-x86-3.5.0.exe`
  * from [git-scm.com](git-scm.com): download and install `git-2.5.3-64-bit.exe`
- * from [cmake.org](cmake.org): download and install `cmake-3.3.2-win32-x86.exe`
+ * from [cmake.org](cmake.org): download and install `cmake-3.3.2-win32-x86.exe`. You do not need to add cmake to the system PATH or create an icon.
 
 ## getting the source code
 To download the source code, do the following:
@@ -33,7 +33,13 @@ TODO:
 To configure and build the source code, do the following:
  * Start QT Creator.
  * Click _Open Project_.
- * Browse to the source code 
+ * Browse to the source code (_C:\TBE_). In my case, Qt Creator started moaning about "kits" - but incorrectly about a CMake kit. But it had found CMake, it just hadn't found a compiler.
+   * click on the _Compilers_ tab
+   * click on the _Add_ button
+   * click on _MinGW_ 
+   * there are new fields below the name/type listbox, click the _Browse..._ button of the _Compiler path:_
+     * select _C:\mingw32\bin\g++.exe_, this will now also enable a combo box at the bottom for _ABI_.
+   * select _Apply_
 
 ## building
 
