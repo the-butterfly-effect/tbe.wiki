@@ -27,19 +27,33 @@ To download the source code, do the following:
  * It will take a while, but the application will complete the cloning and the real Git GUI appears. If you take the Windows Explorer, you'll also see that the `C:\TBE` directory is now filled with files.
 
 ## configuring
-TODO:
- * setup cmake
-
 To configure and build the source code, do the following:
  * Start QT Creator.
  * Click _Open Project_.
- * Browse to the source code (_C:\TBE_). In my case, Qt Creator started moaning about "kits" - but incorrectly about a CMake kit. But it had found CMake, it just hadn't found a compiler.
+ * Browse to the source code (_C:\TBE_). In my case, Qt Creator started moaning about "kits" - but incorrectly about a CMake kit. But it had found CMake, it just hadn't found Qt, compiler and gdb.
+   * click on the _Qt versions_ tab
+     * click on the _Add..._ button and locate your `qmake` binary (_C:\Qt\4.8.6\bin\qmake.exe_)
+     * click _Apply_
    * click on the _Compilers_ tab
-   * click on the _Add_ button
-   * click on _MinGW_ 
-   * there are new fields below the name/type listbox, click the _Browse..._ button of the _Compiler path:_
-     * select _C:\mingw32\bin\g++.exe_, this will now also enable a combo box at the bottom for _ABI_.
-   * select _Apply_
+     * click on the _Add_ button
+     * click on _MinGW_ 
+     * there are new fields below the name/type listbox, click the _Browse..._ button of the _Compiler path:_
+       * select _C:\mingw32\bin\g++.exe_, this will now also enable a combo box at the bottom for _ABI_.
+     * select _Apply_
+   * click on the _Debuggers_ tab
+     * click on the _Add_ button
+     * locate the gdb binary in _C:\mingw32\bin\gdb.exe_
+     * click _Apply_
+   * if the _Kits_ tab shows a fully workable kit (i.e. no stop sign), click _OK_ and be happy
+     * otherwise, click _Add_
+     * Name your new config appropriately
+     * Click _Apply_
+     * _Remove_ the (still wrong) _Default_
+     * Click _OK_.
+ * As you now have a workable Kit, it should be possible to continue the dialog.
+ * Adjust the _Build directory_ to `C:\TBE\build` and click _Next_
+ * Click _Run CMake_, it should generate some output and everything should be just fine.
+ * Click _Finish_
 
 ## building
 
