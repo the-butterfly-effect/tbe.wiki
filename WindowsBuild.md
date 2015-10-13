@@ -57,13 +57,20 @@ To configure and build the source code, do the following:
  * Click _Run CMake_, it should generate some output and everything should be just fine.
  * Click _Finish_
 
-**TODO:** configure *Debug* vs *Release*
+In order to make sure that after a compile job, Qt also runs the installer job, do the following:
+ * in the left column, click on _Projects_
+ * in the _Build&Run_ config, search the _build steps_.
+ * click the _Add Build Step_ combobutton and select _Make_
+ * in the _Targets:_ box, select _install_
 
 ## Compiling the source code
 
 ### compile Debug version and run internally
 To just compile the source code, run the build tool (the hammer in the bottom-left of Qt Creator).
-Qt Creator will start compiling, but this will take a while. You might want to click on the _Compile Output_ button at the bottom to show the dialog with the compiler output. Everything should compile as expected.
+Qt Creator will start compiling, but this will take a while. You might want to click on the _Compile Output_ button at the bottom to show the dialog with the compiler output. Everything should compile as expected and 
+install in `C:\usr\`. Oops. We'd better fix that in the future :smile: 
+
+
 
 ### compile Release version for packaging
 TODO
