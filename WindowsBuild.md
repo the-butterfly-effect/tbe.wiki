@@ -16,6 +16,7 @@ Install the following packages:
  * also from [qt.io](qt.io): download and install `qt-creator-opensource-windows-x86-3.5.0.exe`
  * from [git-scm.com](git-scm.com): download and install `git-2.5.3-64-bit.exe`
  * from [cmake.org](cmake.org): download and install `cmake-3.3.2-win32-x86.exe`. You do not need to add cmake to the system PATH or create an icon.
+ * from [nsis.sf.net](nsis.sf.net): download and install `nsis-3.0b2-setup.exe`.
 
 ## getting the source code
 To download the source code, do the following:
@@ -76,4 +77,13 @@ install in `C:\usr\`. Oops. We'd better fix that in the future :smile:
 TODO
 
 ## packaging
-TODO
+To setup packaging, we first have to clone the `all` project target.
+ * on the left bar, click on _Projects_
+ * After _Edit Build Configuration_, make sure that _all_ is selected.
+   * click the _Add_ combobutton and select _Clone Selected_
+   * set the name to _packaging_
+ * _Add Build Step_ and select _Make_
+ * click on _package_
+
+If you now set the right build target _packaging_ and build, cpack will run and run NSIS.
+The result should be an installer in the `C:\TBE\build\` directory.
