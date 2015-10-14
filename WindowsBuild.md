@@ -87,3 +87,7 @@ To setup packaging, we first have to clone the `all` project target.
 
 If you now set the right build target _packaging_ and build, cpack will run and run NSIS.
 The result should be an installer in the `C:\TBE\build\` directory.
+
+Note that the packaging for now adds two more directories in `C:\`: `share` and `games`, i.e. the subdirectories of the `usr` directory mentioned before. It's a bit of a mess. Sorry about that!
+
+The resulting installer installs into `C:\Program Files(x86)\thebutterflyeffect`, where the executable is in `games\tbe.exe` and everything else inside `share`. It's the same directory  tree structure as used in the deb and rpm packages on Linux.
