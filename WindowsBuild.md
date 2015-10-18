@@ -5,6 +5,9 @@ It should be similar to build for Windows 8 or 10. However, to make sure that ev
 
 For now, this page is a work-in-progress: the original wiki page on Sourceforge.net was lost when sf decided to just throw away all custom pages.
 
+:exclamation: TODO: add CPACK=1 to the Windows debug and release setup and adjust below text for that.
+
+
 ## Installing various packages
 
 Note: below are the versions of packages as used by Klaas to build release `0.9.2`. If you are reading this page, probably a few packages have already released newer versions. Apart from Qt, which must remain at version 4.x, all other packages are relatively free in version numbers, so at your preference please pick a later version.
