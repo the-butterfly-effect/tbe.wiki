@@ -8,13 +8,16 @@ We used the following configuration to build TBE for MacOSX:
 Install the above packages.
 
 ## Building for local run
-Just run:
-{{{
-  make clean
-  make 
 ### Compilation
+Just run:
+
+    make clean
+    make
 
 ### Running locally
+Just type:
+
+    ./tbe
 
 ## Building for packaging
 
