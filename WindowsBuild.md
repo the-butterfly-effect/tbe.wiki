@@ -5,8 +5,6 @@ It should be similar to build for Windows 8 or 10. However, to make sure that ev
 
 For now, this page is a work-in-progress: the original wiki page on Sourceforge.net was lost when sf decided to just throw away all custom pages.
 
-:exclamation: TODO: add CPACK=1 to the Windows debug and release setup and adjust below text for that.
-
 
 ## Installing various packages
 
@@ -91,6 +89,4 @@ To setup packaging, we first have to clone the `all` project target.
 If you now set the right build target _packaging_ and build, cpack will run and run NSIS.
 The result should be an installer in the `C:\TBE\build\` directory.
 
-Note that the packaging for now adds two more directories in `C:\`: `share` and `games`, i.e. the subdirectories of the `usr` directory mentioned before. It's a bit of a mess. Sorry about that!
-
-The resulting installer installs into `C:\Program Files(x86)\thebutterflyeffect`, where the executable is in `games\tbe.exe` and everything else inside `share`. It's the same directory  tree structure as used in the deb and rpm packages on Linux.
+The resulting installer installs into `C:\Program Files(x86)\thebutterflyeffect`, where the executable is in `usr\games\tbe.exe` and everything else inside `usr\share`. It's the same directory  tree structure as used in the packages on Linux.
