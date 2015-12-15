@@ -20,4 +20,7 @@ Just type:
     ./tbe
 
 ## Building for packaging
+It will be as simple as:
 
+    cd build
+    make package
