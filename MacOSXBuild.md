@@ -20,7 +20,11 @@ Just type:
     ./tbe
 
 ## Building for packaging
-It will be as simple as:
+It will (once done) be as simple as:
 
     cd build
     make package
+
+This will generate a tgz file containing everything that should go into the bundle.
+
+TODO: how to convert the tgz to the actual bundle.
