@@ -29,9 +29,11 @@ It will (once done) be as simple as:
 
 This will generate a tgz file containing everything that should go into the bundle.
 
-After upgrading to OS X 10.11.2 (El Capitan) the released package for Qt 4.8.7 used above didn't work anymore. Also a build from source didn't work. A lot of APIs are not available anymore, see https://developer.apple.com/library/mac/documentation/GraphicsImaging/Reference/ColorSync_Manager/index.html#//apple_ref/c/func/CMCloseProfile
+## Mac OS X 10.11.2 (El Capitan) build problem
+
+After upgrading to Mac OS X 10.11.2 (El Capitan) the released package for Qt 4.8.7 used above didn't work anymore. Also a build from source didn't work. A lot of APIs are not available anymore, see https://developer.apple.com/library/mac/documentation/GraphicsImaging/Reference/ColorSync_Manager/index.html#//apple_ref/c/func/CMCloseProfile
 So in order to get 4.8.7 to work on El Capitan the Qt source needs to be patched. Might be smarter to move to Qt 5 than to use a modified version of 4.8.7 because you also need to make sure it works on a couple of older Mac OS X versions and we make it harder for other developers to build TBE from source.
 
-TODOs:
+## TODO:
 * investigate & build a modified version of Qt 4 or move to Qt 5
 * how to convert the tgz to the actual bundle.
