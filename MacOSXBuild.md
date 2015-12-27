@@ -1,8 +1,10 @@
 
 We used the following configuration to build TBE for MacOSX:
-* MacOSX Yosemite 10.10.5 64-bit
+* Mac OS X Yosemite 10.10.5 64-bit
 * XCode 7.1.0, with clang 7.0.0
 * Qt 4.8.7  qt-opensource-mac-4.8.7.dmg
+
+Note: currently the build doesn't work on El Capitan, see the information at the bottom.
 
 ## Configuration
 Install the above packages.
