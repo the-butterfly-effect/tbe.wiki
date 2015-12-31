@@ -6,7 +6,7 @@ We used the following configuration to build TBE for MacOSX:
 
 Note: currently the build doesn't work on El Capitan using a standard Qt 4.8.7 install, see the information at the bottom.
 
-Note 20151213: commit 112938cbea207745139b109f2797b05a399ebb35 restructures the layout of files, this currently breaks the Mac OS X build. This should be resolved within a week. For a build on Mac OS X commit b98e61ccb58133d50d32e660b1bb1ee0080c7427 can be used of December 17, that's known to succeed.
+Note 20151231: commit 112938cbea207745139b109f2797b05a399ebb35 restructures the layout of files, this currently breaks the Mac OS X build. This should be resolved within a week. For a build on Mac OS X commit b98e61ccb58133d50d32e660b1bb1ee0080c7427 can be used of December 17, that's known to succeed.
 
 ## Configuration
 Install the above packages.
