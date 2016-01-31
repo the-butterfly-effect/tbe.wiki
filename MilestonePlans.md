@@ -14,9 +14,9 @@ Planned features:
 
 [Milestone B](https://github.com/kaa-ching/tbe/milestones/Milestone%20B):
 * make the level editor work again
-* new objects?
-* new levels?
+* new objects: pingus, seesaw.
+* dozens of new levels!
 * hint mechanism
-* switch to Qt5?
+* switch to Qt5!
 
 
