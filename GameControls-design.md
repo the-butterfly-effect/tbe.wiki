@@ -1,5 +1,7 @@
 This page describes how the new GameControls class works and interfaces with the other components.
 
+**Note: this new design is implemented as part of Milestone B on branch NewGameControls.**
+
 In milestone A (up to almost the end of milestone B), the SimulationControls class handled both the state machine and the buttons in the UI. Coupled with confusing links to other classes and spaghetti signal-slots, it was clear that this design had to improve.
 
 ## The base design principles
