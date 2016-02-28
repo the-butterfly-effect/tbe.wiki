@@ -6,12 +6,15 @@ In milestone A (up to almost the end of milestone B), the SimulationControls cla
 
 ## The base design principles
 
-Separation of Concern:
+Separation of Concerns:
   * MainWindow owns the main window, including the menu and some of the QActions
   * ResizingGraphicsView displays the scene
   * SimulationControls (TODO: change name) is part of the scene and contains the QActions and the buttons for play, pause, etc.
   * ViewWorld is the actual scene and is the QT class interfacing with World, the top-level internal model class
   * GameStateMachine contains the state machine with all states, receives all signals and makes decisions on what to do
+
+![Class diagram around GameStateMachine](http://the-butterfly-effect.org/wiki-images/new-class-diagram.png)
+
 
 The risk of GameStateMachine is to become the "God Class" anti-pattern.
 
