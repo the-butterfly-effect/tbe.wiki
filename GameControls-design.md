@@ -13,7 +13,14 @@ Separation of Concern:
 
 The risk of GameControls is to become the "God Class" anti-pattern.
 
+GameControls only decides on what to do with each signal. Upon state changes, other classes have to act.
+
 ## State machine inside GameControls
+
+![GameControls state diagram](http://the-butterfly-effect.org/wiki-images/new-state-diagram.png)
+
+The above image implies that GameControls will have 11 states, of which two contain sub-states.
 
 ## SimulationControls vs GameControls
 
+Only RunningState and StoppedState listen to SimulationControls events.
