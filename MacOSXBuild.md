@@ -5,7 +5,7 @@ We used the following configuration to build TBE for MacOSX:
   Apple LLVM version 7.0.2 (clang-700.1.81)
   Target: x86_64-apple-darwin15.3.0
   Thread model: posix
-* Qt 5.5.1
+* Qt 5.6.0
 * cmake                          @3.4.3          devel/cmake
 * expat                          @2.1.0          textproc/expat
 * gettext                        @0.19.7         devel/gettext
