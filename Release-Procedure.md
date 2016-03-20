@@ -1,7 +1,7 @@
 ## Introduction
 Why write down the release procedure?
 
-Simple: the is not just developed by Klaas any more, so we need to set processes and make sure that everyone understands where we are. It will prevent angry packers, annoyed translators and such.
+Simple: tbe is not just developed by Klaas any more, so we need to set processes and make sure that everyone understands where we are. It will prevent angry packagers, annoyed translators and such.
 
 TODO: Figure out how to announce phase changes to everyone involved.
 
