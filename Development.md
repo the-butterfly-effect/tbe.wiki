@@ -1,8 +1,6 @@
-# Development 
-
 This page will contain information applicable during development.
 
-## Coding Style
+# Coding Style
 
 We are following the [Qt Coding Style](https://wiki.qt.io/Qt_Coding_Style). The settings for [Artistic Style](http://astyle.sourceforge.net) can be found on the [Qt Coding Style](https://wiki.qt.io/Qt_Coding_Style) page. There are integrations available for all major editors and IDEs. 
 
