@@ -6,4 +6,6 @@ We are following the [Qt Coding Style](https://wiki.qt.io/Qt_Coding_Style). The 
 
 Remark: we all have a couple of style issues that we would do differently than described in the [Qt Coding Style](https://wiki.qt.io/Qt_Coding_Style) but agreed that following a standard is easier, also for new contributors.
 
+# Resources
 
+- [Qt5 Cadaques](http://qmlbook.github.io): online book, work in progress. Sources and the following formats available: PDF, ePub and QtHelp.  
