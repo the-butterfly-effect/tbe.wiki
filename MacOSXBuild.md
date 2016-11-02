@@ -1,17 +1,17 @@
 
 We used the following configuration to build TBE for OS X:
-* OS X El Capitan 10.11.4 64-bit
+* macOS Sierra 10.12.1 64-bit
 * Compiler: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ --version
-  Apple LLVM version 7.3.0 (clang-703.0.29)
-  Target: x86_64-apple-darwin15.4.0
+  Apple LLVM version 8.0.0 (clang-800.0.42.1)
+  Target: x86_64-apple-darwin16.1.0
   Thread model: posix
-* Qt 5.6.0
-* cmake                          @3.4.3          devel/cmake
-* expat                          @2.1.0          textproc/expat
-* gettext                        @0.19.7         devel/gettext
+* Qt 5.7.0
+* cmake                          3.6.2           HomeBrew
+* expat                          @2.2.0          textproc/expat
+* gettext                        @0.19.8.1       devel/gettext
 * libiconv                       @1.14           textproc/libiconv
 * ncurses                        @6.0            devel/ncurses
-* git                            @2.7.1          devel/git
+* git                            2.10.2          HomeBrew
 
 Currently[MacPorts](http://www.macports.org) was used to install the needed libraries, will probably move to [Homebrew](http://brew.sh).
 
@@ -42,4 +42,4 @@ It will (once done) be as simple as:
 This doesn't work at the moment, work in progress.
 
 ## TODO:
-See [https://github.com/the-butterfly-effect/tbe/issues/45](https://github.com/the-butterfly-effect/tbe/issues/45)
+See [Improve OS X support #226](https://github.com/the-butterfly-effect/tbe/issues/226)
